@@ -8,7 +8,7 @@ class AppConstants {
 
   // Database
   static const String databaseName = 'laundryfull.db';
-  static const int databaseVersion = 2;
+  static const int databaseVersion = 3;
 
   // Invoice
   static const String defaultInvoicePrefix = 'LNDR';
